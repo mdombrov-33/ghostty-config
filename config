@@ -1,0 +1,86 @@
+# ── core
+term = xterm-256color
+shell-integration = detect
+shell-integration-features = cursor,sudo,title
+
+# ── window
+macos-non-native-fullscreen = true
+macos-option-as-alt = left
+macos-titlebar-style = transparent
+window-padding-x = 14
+window-padding-y = 12
+window-padding-balance = true
+window-colorspace = display-p3
+resize-overlay = always
+resize-overlay-position = center
+
+# ── background
+background = #0E0B14
+foreground = #CEC6E8
+background-opacity = 0.90
+
+# ── cursor
+cursor-style = block
+cursor-style-blink = true
+cursor-color = #9D6FFF
+cursor-text = #0E0B14
+adjust-cursor-thickness = 160%
+
+# ── font
+font-family = JetBrains Mono Light
+font-family-bold = JetBrains Mono Bold
+font-family-italic = JetBrains Mono Italic
+font-family-bold-italic = JetBrains Mono Bold Italic
+font-size = 16
+font-thicken = true
+bold-is-bright = true
+adjust-cell-width = -4%
+
+# ── selection
+selection-background = #3D2670
+selection-foreground = #E8E0FF
+
+# ── behavior
+mouse-hide-while-typing = false
+copy-on-select = true
+confirm-close-surface = false
+link-url = true
+
+# ── keybinds
+keybind = super+f=toggle_fullscreen
+
+# ── palette: normal (0–7)
+# deep purple-black
+palette = 0=#1A1525
+# rose
+palette = 1=#E05C7A
+# mint
+palette = 2=#3ECFA0
+# warm gold
+palette = 3=#E8D76A
+# violet-blue
+palette = 4=#7B5EFF
+# orchid
+palette = 5=#C96FE8
+# aqua
+palette = 6=#2ECFCF
+# lavender-white
+palette = 7=#CEC6E8
+
+# ── palette: bright (8–15)
+# muted purple
+palette = 8=#3A2F50
+# hot pink
+palette = 9=#FF7090
+# neon mint
+palette = 10=#00EEB0
+# electric gold
+palette = 11=#FFE87A
+# soft violet
+palette = 12=#9D78FF
+# electric orchid
+palette = 13=#E890FF
+# neon aqua
+palette = 14=#00EFEF
+# pure lavender
+palette = 15=#F0EAFF
